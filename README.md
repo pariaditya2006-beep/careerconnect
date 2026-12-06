@@ -77,3 +77,4 @@ git push -u origin main
 ## Security / academic note
 This is a functional educational starter, not a security-audited production system. Review and understand the code, change secrets, test all flows, and follow your institution's rules for AI-assisted work before submission.
 "# careerconnect-" 
+"# careerconnect-" 
